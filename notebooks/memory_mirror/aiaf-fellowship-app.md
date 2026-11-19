@@ -1,11 +1,11 @@
 ---
 name: aiaf-fellowship-app
-description: AI Alignment Foundation (AE Studio) Fellowship application — submitted 2026-08-17; final essay text + the Berg et al. self-referential-processing critique prepped for the video question
+description: AI Alignment Foundation (AE Studio) Fellowship application — submitted 2026-08-17, ❌ REJECTED (reported 2026-10-21); final essay text + the Berg et al. self-referential-processing critique prepped for the video question
 metadata: 
   node_type: memory
   type: project
   originSessionId: 0f9765ee-0dde-4182-9c59-985ed057d361
-  modified: 2026-08-18T04:44:10.550Z
+  modified: 2026-10-21T19:02:08.516Z
 ---
 
 # AIAF / AE Studio Fellowship — applied 2026-08-17

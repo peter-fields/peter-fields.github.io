@@ -5,17 +5,18 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 24e0f58e-a194-4c1e-a0de-757c991eef02
-  modified: 2026-08-20T03:55:37.001Z
+  modified: 2026-11-18T20:12:32.693Z
 ---
 
 # Mercatus Center — Future of Scientific Discovery Emerging Scholar
 
-**Status:** application prepared (v2 answers below) — shared for records 2026-08-19.
+**Status:** ✅ **STARTED Mon 2026-11-16** — Peter is in Arlington, in the role (he confirmed 2026-11-18). Application v2 answers below, shared for records 2026-08-19.
+**Official (offer letter, `~/Downloads/Offer_Letter_Peter_Fields.pdf`):** title **"Emerging Scholar, Science Track"**, reporting to **Dr. Rebecca Lowe** (Philosophy Senior Research Fellow). One-year at-will temporary term **2026-11-16 → 2027-11-16**. Salary **$140,000**. Letter dated 9/3, addendum 9/4 changed the dates; signed by Peter via DocuSign **2026-09-04** (signed by Benjamin Klutsey, Exec Director). A performance agreement defining expectations is to be worked out shortly after the start. HR: Cara Dalrymple (offer), Sarah Jones (payroll/benefits). Use "Emerging Scholar, Science Track" on resumes/bios — not "Future of Scientific Discovery" (that was the posting's name).
 **Origin / lane:** this is the **Mercatus opening from the ZOË/Cluny conference** (Luke Burgis introduced Peter to Mercatus folks; Peter ticked "yes" to a possible DC fellowship). The "AI + public-engagement / humanities / policy" lane realized — see [[zoe-scholarship-app]].
 
 ## Position
 - **Future of Scientific Discovery Emerging Scholar** (2 positions), Mercatus Center @ George Mason.
-- Full-time, **1 year, Arlington VA (in person)**, **Sept 8 2026 – Sept 8 2027**. Salary **$80K–$150K**.
+- Full-time, **1 year, Arlington VA (in person)**. Posted dates were Sept 8 2026 – Sept 8 2027; **actual term Nov 16 2026 – Nov 16 2027** (per offer letter). Posted range $80K–$150K; actual $140K.
 - Part of the **Emerging Scholars Program** (identifies "rising classical liberal thinkers," makes them stronger public communicators). Led by **Rebecca Lowe** (Director of Emerging Scholars). Two assigned mentors each.
 - Structure: substantial research project + regular public-facing writing/multimedia; weekly work-in-progress seminar; policy discussion group; 1:1s; **10-week communications training** (writing, branding, public speaking, media, podcasting, design).
 - Track themes: institutions/norms around science (funding, regulation, incentives); effects of AI/emerging tools on research; communicating new scientific frontiers; moral/civic implications of accelerating discovery.

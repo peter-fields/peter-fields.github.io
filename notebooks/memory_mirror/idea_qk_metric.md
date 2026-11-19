@@ -5,6 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 3ac71653-2ed5-495b-8df3-628fd3bd1784
+  modified: 2026-10-30T00:42:01.964Z
 ---
 
 ## W_QK = G (metric) + B (2-form): Shared Geometry of Attention Heads
@@ -68,6 +69,7 @@ W_E projection mass (90% variance subspace of W_E):
 - attn-only-2l B_crude captures 53% of per-head B norm; GPT-2 only 28% — tighter coordination in simpler model
 - G_crude / mean head G norm ≈ 0.26 for GPT-2 — most QK structure is head-specific, not shared
 - G_crude is indefinite (319 pos, 449 neg eigenvalues for GPT-2) — not a Riemannian metric, closer to pseudo-Riemannian / Lorentzian
+- **Sign structure, worked out 2026-10-29 (Iliad friends asked "timelike vs spacelike?"):** per head, x^T G x = p·q with p = query reading, q = key reading = ¼(|p+q|² − |p−q|²) = light-cone coordinates (uv = t² − x²). So each head's G is 64 copies of 1+1 Minkowski: positive = read alike by Q and K (prefers sameness), negative = read with opposite sign (prefers difference), null = read by one side only. The per-head 64/64 count is FORCED by rank; the learned content is the size tilt — proposed stat trace(G)/Σ|eig| (+1 pure matching … −1 pure anti-matching), which should track Q/K subspace alignment. **The G_crude count 319/449 is NOT forced and is gauge-proof** (Sylvester: the count survives any invertible change of basis, incl. LN-gain folding). Random weights would give ≈384/384 → check vs a random-init baseline before leaning on it. Physics caveat: split signature (≥2 each) has no future/past split, so no causal-ordering reading.
 
 ### Content vs compute split
 - **G** = content matching, lives in W_E subspace (~0.69 W_E mass)

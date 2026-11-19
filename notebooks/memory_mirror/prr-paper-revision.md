@@ -1,15 +1,18 @@
 ---
 name: prr-paper-revision
-description: "PRR paper revision (Fields et al., temperature tuning in EBMs) — thesis framing, reviewer summary, agreed revision strategy, and to-do list. Deadline 2026-06-11."
+description: "PRR paper (Fields et al., temperature tuning in EBMs) — ✅ ACCEPTED 2026-09-01 by Physical Review Research; proofs returned + submitted by 2026-10-21, awaiting publication (nothing pending). Thesis framing, reviewer summary, agreed revision strategy, and to-do list kept for reference."
 metadata: 
   node_type: memory
   type: project
   originSessionId: 16e414e4-67ef-43e3-998e-1352a5c78aa9
+  modified: 2026-10-21T19:02:06.974Z
 ---
 
-# PRR Paper Revision — Fields et al., "Understanding temperature tuning in energy-based models"
+# PRR Paper — Fields et al., "Understanding temperature tuning in energy-based models"
 
-**Why:** Submitted to Physical Review Research (MS ID VM10051W/Fields, arXiv 2512.09152v1). One critical reviewer (R1) and one positive reviewer (R2). Stephanie Palmer has approved a revision strategy that reframes rather than restructures. Deadline 2026-06-11 (when advisor goes on vacation).
+**✅ ACCEPTED 2026-09-01** by Physical Review Research as a Regular Article (MS ID VM10051W/Fields; Chief Editor Juan-Jose Lietor-Santos). Referee 1 (previously the critical/lean-reject reviewer) came back with "no remaining substantive scientific concerns" — called the response "persuasive," manuscript "technically sound, clearly presented." DOI: https://doi.org/10.1103/g8cm-7ps7. Preprint: arXiv:2512.09152. **Next step (per APS):** submit unmarked TeX/Word source + separate figure files at authors.aps.org/Submissions within 3 business days of 9/1 acceptance email (email forwarded 2026-09-16, so check whether this deadline has already been handled). Copyright/licensing agreement to follow separately. Optional: APS invites a plain-language summary for potential Physics/press coverage, and recommends notifying UChicago's press office.
+
+**Why (historical):** Submitted to Physical Review Research (MS ID VM10051W/Fields, arXiv 2512.09152v1). One critical reviewer (R1) and one positive reviewer (R2). Stephanie Palmer approved a revision strategy that reframed rather than restructured. Deadline 2026-06-11 (when advisor went on vacation). Everything below is the revision record — kept for reference (how the final edits were decided) and in case the source-file submission needs it.
 
 **How to apply:** Any work on this paper should respect the lean-revision posture (minimal additions, sharpen existing content), avoid overclaiming, and route through the agreed strategy below. Repo paths: manuscript at `~/Git/temp_tuning_draft/` (LaTeX), code at `~/Git/temp-tune/` (Julia, currently on `dev` branch). Strategy doc on disk: `~/Documents/markdown/revision_strategy_notes.md`.
 
@@ -65,6 +68,13 @@ The κ vs C framework in Appendix C formalizes when raising vs lowering τ is op
 ---
 
 ## To-do list
+
+**✅ STATUS 2026-08-24 — REVISION RESUBMITTED TO APS PRR. Off Peter's desk.** All coauthors
+signed off (Wave ✅, Stephanie ✅, David Schwab ✅); revision + point-by-point reply +
+latexdiff diff submitted. ⏳ **Awaiting editor/referee decision — no action unless APS
+responds.** Everything below is historical detail from the revision process (kept for the
+latexdiff/Overleaf recipe and the caption-audit record, both of which will be useful if a
+second round of revisions comes back).
 
 **STATUS 2026-06-16 — REVISION DRAFTED & EMAILED TO COAUTHORS (Stephanie/Wave/David).** All referee edits done (A prose; B all 7 R2 minors; C both R2 majors); scaled color-image explanation + NITMB grants verified; temp-tune repo link added to appendix. Three PDFs compiled **on Overleaf** (local BasicTeX was too minimal — missing biber/latexdiff + many packages; not worth the install fight) and emailed: revised manuscript, point-by-point reply, and the latexdiff marked-up diff. **diff.tex was generated locally** with the official latexdiff perl script (fetched from CTAN to `/tmp/latexdiff`): `perl /tmp/latexdiff "older versions/original_submission/main_arxiv_comments_cleaned.tex" main_revised.tex > diff.tex` (old=original submission, new=revised); compiles on Overleaf with main_revised's preamble + same figures/bib. **⚠️ PATH UPDATE (2026-07-17 restructure):** the baseline `main_arxiv_comments_cleaned.tex` was moved into `older versions/original_submission/` — MUST quote the space in the path or latexdiff errors "file not found". `main_revised.tex` stayed in repo root.
 - **STATUS 2026-06-24 — mostly off Peter's desk, awaiting coauthors.** **Fig 2 label edit DONE** (R2 minor). ⚠️ **Fig 3 code remake/verify is NOT done** (the deferred reproducibility check — re-run the Fig 3 cell with `r=4→3` after the loader fix and confirm it matches the published figure; see §D.1). **Wave (Vudtiwat Ngampruetikorn) has taken a pass at Peter's edits → Peter's next action is to read what Wave wrote.** Still awaiting **Stephanie (Palmer)** and **David (Schwab)**. After all coauthor comments are in: incorporate → APS PRR resubmission (clean PDF + latexdiff diff + reply letter).
