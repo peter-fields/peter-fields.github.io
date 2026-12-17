@@ -16,6 +16,7 @@
 title: Peter Fields
 description: Notes on machine learning, statistical physics, and other technical matters.
 url: "https://peter-fields.github.io"
+og_image: "/assets/images/bio-photo.jpg"  # default preview image when links are shared
 
 # Build settings
 search: true
@@ -40,6 +41,7 @@ social:
     - "https://scholar.google.com/citations?user=vWoUWkkAAAAJ"
     - "https://www.linkedin.com/in/peter-fields-8a9473106/"
     - "https://noanswers.substack.com/"
+    - "https://substack.com/@peterwfields"
 
 include:
   - _pages
@@ -70,7 +72,7 @@ plugins:
   - jekyll-remote-theme
 
 author:
-  name   : "Peter Fields"
+  name   : "Peter W. Fields"
   avatar : "/assets/images/bio-photo.jpg"
   bio    : "Physicist interested in machine learning, statistical physics, and any topic where good questions are to be found."
   links:
