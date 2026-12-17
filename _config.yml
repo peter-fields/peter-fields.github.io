@@ -31,6 +31,16 @@ paginate_path: /page:num/
 
 github_username: peter-fields
 
+# Tells search engines these profiles are all the same person (JSON-LD "sameAs")
+social:
+  type: Person
+  name: "Peter Fields"
+  links:
+    - "https://github.com/peter-fields"
+    - "https://scholar.google.com/citations?user=vWoUWkkAAAAJ"
+    - "https://www.linkedin.com/in/peter-fields-8a9473106/"
+    - "https://noanswers.substack.com/"
+
 include:
   - _pages
 
